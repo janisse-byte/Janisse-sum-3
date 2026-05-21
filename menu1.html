@@ -1,0 +1,122 @@
+<html>
+<head>
+<title>Menu Makanan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Menu Makanan Berat</h1>
+<p>Nasi & Lauk Lezat</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="home.html">Home</a></li>
+
+<li>
+<a href="#">Makanan</a>
+<ul>
+<li><a href="menu1.html">Nasi & Lauk</a></li>
+<li><a href="menu1,2.html">Mie & Sup</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Minuman</a>
+<ul>
+<li><a href="menu2.html">Dingin</a></li>
+<li><a href="menu2.html">Hangat</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Snack</a>
+<ul>
+<li><a href="menu3.html">Gorengan</a></li>
+<li><a href="menu3.html">Ringan</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Dessert</a>
+<ul>
+<li><a href="menu4.html">Manis</a></li>
+<li><a href="menu4.html">Dingin</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Paket</a>
+<ul>
+<li><a href="menu5.html">Hemat</a></li>
+<li><a href="menu5.html">Keluarga</a></li>
+</ul>
+</li>
+
+<li>🛒 <span id="cart">0</span></li>
+</ul>
+</nav>
+<b> Nasi & Lauk</b>
+<div class="container">
+
+<div class="card">
+<img src="nasgor.avif">
+<h3>Nasi Goreng</h3>
+<p>Gurih & lezat</p>
+<p>Rp 20.000</p>
+<button onclick="beli('Nasi Goreng')">Beli</button>
+</div>
+
+<div class="card">
+<img src="ayamgrg.jpg">
+<h3>Ayam Goreng</h3>
+<p>Crispy dan enak</p>
+<p>Rp 22.000</p>
+<button onclick="beli('Ayam Goreng')">Beli</button>
+</div>
+
+<div class="card">
+<img src="rendang.jpg">
+<h3>Rendang</h3>
+<p>Pedas khas Padang</p>
+<p>Rp 30.000</p>
+<button onclick="beli('Rendang')">Beli</button>
+</div>
+
+<div class="card">
+<img src="sk.jpg">
+<h3>Sate Ayam</h3>
+<p>Dengan bumbu kacang</p>
+<p>Rp 25.000</p>
+<button onclick="beli('Sate Ayam')">Beli</button>
+</div>
+
+<div class="card">
+<img src="ck.jpg">
+<h3>Chicken Katsu</h3>
+<p>Nasi dengan ayam yang juicy dan crispy</p>
+<p>Rp 30.000</p>
+<button onclick="beli('Chicken Katsu')">Beli</button>
+</div>
+
+<div class="card">
+<img src="a.jpg">
+<h3>Stir Fried Asparagus</h3>
+<p>Garlicky taste of the asparagus</p>
+<p>Rp 35.000</p>
+<button onclick="beli('Stir Fried Asparagus')">Beli</button>
+</div>
+
+</div>
+<div style="text-align:center; margin:20px;">
+    <button onclick="confirmPembelian()">
+        Confirm Pembelian
+    </button>
+</div>
+
+<footer> 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

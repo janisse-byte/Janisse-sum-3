@@ -1,0 +1,125 @@
+<html>
+<head>
+<title>Menu Minuman</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Menu Minuman</h1>
+<p>Segar & Menyegarkan</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+<a href="#">Makanan</a>
+<ul>
+<li><a href="menu1.html">Nasi & Mie</a></li>
+<li><a href="menu1,2.html">Lauk</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Minuman</a>
+<ul>
+<li><a href="menu2.html">Dingin</a></li>
+<li><a href="menu2,2.html">Hangat</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Snack</a>
+<ul>
+<li><a href="menu3.html">Gorengan</a></li>
+<li><a href="menu3,2.html">Ringan</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Dessert</a>
+<ul>
+<li><a href="menu4.html">Manis</a></li>
+<li><a href="menu4,2.html">Dingin</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Paket</a>
+<ul>
+<li><a href="menu5.html">Hemat</a></li>
+<li><a href="menu5,2.html">Keluarga</a></li>
+</ul>
+</li>
+
+<li>🛒 <span id="cart">0</span></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<img src="mandi.jpg">
+<h3>Es Teh Manis</h3>
+<p>Minuman segar dengan gula pas</p>
+<p>Rp 5.000</p>
+<button onclick="beli('Es Teh Manis')">Beli</button>
+</div>
+
+<div class="card">
+<img src="jeruk.jpeg">
+<h3>Es Jeruk</h3>
+<p>Jeruk asli segar dengan es</p>
+<p>Rp 7.000</p>
+<button onclick="beli('Es Jeruk')">Beli</button>
+</div>
+
+<div class="card">
+<img src="boba.jpg">
+<h3>Brown Sugar Boba</h3>
+<p>Minuman kekinian dengan boba</p>
+<p>Rp 18.000</p>
+<button onclick="beli('Brown Sugar Boba')">Beli</button>
+</div>
+
+<div class="card">
+<img src="eskopi.jpg">
+<h3>Ice coffee</h3>
+<p>Es kopi yang menyegarkan</p>
+<p>Rp 18.000</p>
+<button onclick="beli('Es kopi')">Beli</button>
+</div>
+
+<div class="card">
+<img src="m.jpg">
+<h3>Matcha</h3>
+<p>Matcha yang segar</p>
+<p>Rp 28.000</p>
+<button onclick="beli('Matcha')">Beli</button>
+</div>
+
+<div class="card">
+<img src="jus.jpg">
+<h3>Jus Buah Segar</h3>
+<p>Campuran buah pilihan sehat</p>
+<p>Rp 10.000</p>
+<button onclick="beli('Jus Buah')">Beli</button>
+</div>
+
+</div>
+<div style="text-align:center; margin:20px;">
+    <button onclick="confirmPembelian()">
+        Confirm Pembelian
+    </button>
+</div>
+
+<footer>
+<p> 2026 Toko Makanan</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

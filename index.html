@@ -1,0 +1,126 @@
+<html>
+<head>
+<title>Menu Makanan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="top-banner">
+  <img src="images.jpg" alt="header">
+<header>
+<h1>Selamat datang di website kami</h1>
+<p>Nasi & Lauk Lezat</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+<a href="#">Makanan</a>
+<ul>
+<li><a href="menu1.html">Nasi & Lauk</a></li>
+<li><a href="menu1,2.html">Mie & Sup</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Minuman</a>
+<ul>
+<li><a href="menu2.html">Dingin</a></li>
+<li><a href="menu2.html">Hangat</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Snack</a>
+<ul>
+<li><a href="menu3.html">Gorengan</a></li>
+<li><a href="menu3.html">Ringan</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Dessert</a>
+<ul>
+<li><a href="menu4.html">Manis</a></li>
+<li><a href="menu4.html">Dingin</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Paket</a>
+<ul>
+<li><a href="menu5.html">Hemat</a></li>
+<li><a href="menu5.html">Keluarga</a></li>
+</ul>
+</li>
+
+<li>🛒 <span id="cart">0</span></li>
+</ul>
+</nav>
+<b> Menu spesial hari ini </b>
+<div class="container">
+
+<div class="card">
+<img src="nasgor.avif">
+<h3>Nasi Goreng</h3>
+<p>Gurih & lezat</p>
+<p>Rp 20.000</p>
+<button onclick="beli('Nasi Goreng')">Beli</button>
+</div>
+
+<div class="card">
+<img src="sk.jpg">
+<h3>Sate Ayam</h3>
+<p>Dengan bumbu kacang</p>
+<p>Rp 25.000</p>
+<button onclick="beli('Sate Ayam')">Beli</button>
+</div>
+
+<div class="card">
+<img src="jus.jpg">
+<h3>Jus Buah Segar</h3>
+<p>Campuran buah pilihan sehat</p>
+<p>Rp 10.000</p>
+<button onclick="beli('Jus Buah')">Beli</button>
+</div>
+
+<div class="card">
+<img src="kopi.avif">
+<h3>Kopi Hitam</h3>
+<p>Kopi pahit khas Indonesia</p>
+<p>Rp 8.000</p>
+<button onclick="beli('Kopi Hitam')">Beli</button>
+</div>
+
+
+<div class="card">
+<img src="pisang.jpg">
+<h3>Pisang Goreng</h3>
+<p>Hangat</p>
+<p>Rp 8.000</p>
+<button onclick="beli('Pisang Goreng')">Beli</button>
+</div>
+
+
+<div class="card">
+<img src="bro.jpg">
+<h3>Brownies</h3>
+<p>Coklat</p>
+<p>Rp 15.000</p>
+<button onclick="beli('Brownies')">Beli</button>
+</div>
+
+</div>
+<div style="text-align:center; margin:20px;">
+    <button onclick="confirmPembelian()">
+        Confirm Pembelian
+    </button>
+</div>
+
+<footer>© 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+</html>

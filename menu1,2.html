@@ -1,0 +1,122 @@
+<html>
+<head>
+<title>Menu Makanan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Menu Makanan Berat</h1>
+<p>Nasi & Lauk Lezat</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+<a href="#">Makanan</a>
+<ul>
+<li><a href="menu1.html">Nasi & Lauk</a></li>
+<li><a href="menu1,2.html">Mie & Sup</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Minuman</a>
+<ul>
+<li><a href="menu2.html">Dingin</a></li>
+<li><a href="menu2,2.html">Hangat</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Snack</a>
+<ul>
+<li><a href="menu3.html">Gorengan</a></li>
+<li><a href="menu3,3.html">Ringan</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Dessert</a>
+<ul>
+<li><a href="menu4.html">Manis</a></li>
+<li><a href="menu4,2.html">Dingin</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Paket</a>
+<ul>
+<li><a href="menu5.html">Hemat</a></li>
+<li><a href="menu5,2.html">Keluarga</a></li>
+</ul>
+</li>
+
+<li>🛒 <span id="cart">0</span></li>
+</ul>
+</nav>
+<b>Mie & Sup</b>
+<div class="container">
+
+<div class="card">
+<img src="bakso.jpg">
+<h3>Bakso</h3>
+<p>Kuah hangat mantap</p>
+<p>Rp 18.000</p>
+<button onclick="beli('Bakso')">Beli</button>
+</div>
+
+<div class="card">
+<img src="mie.avif">
+<h3>Mie Ayam</h3>
+<p>Kenyal & lezat</p>
+<p>Rp 15.000</p>
+<button onclick="beli('Mie Ayam')">Beli</button>
+</div>
+
+<div class="card">
+<img src="sa.avif">
+<h3>Sup Ayam</h3>
+<p>Sup ayam yang hangat dan lezat</p>
+<p>Rp 20.000</p>
+<button onclick="beli('Mie Ayam')">Beli</button>
+</div>
+
+<div class="card">
+<img src="ma.jpg">
+<h3>Mie Aceh</h3>
+<p>Rasa mienya yang gurih</p>
+<p>Rp 25.000</p>
+<button onclick="beli('Mie aceh')">Beli</button>
+</div>
+
+<div class="card">
+<img src="sb.jpg">
+<h3>Sup Buntut</h3>
+<p>Rasa sapi yang melekat dan gurih</p>
+<p>Rp 25.000</p>
+<button onclick="beli('Sup buntut')">Beli</button>
+</div>
+
+<div class="card">
+<img src="si.jpg">
+<h3>Sup ikan</h3>
+<p>Rasa ikan yang melekat dan gurih</p>
+<p>Rp 30.000</p>
+<button onclick="beli('Sup ikan')">Beli</button>
+</div>
+
+</div>
+<div style="text-align:center; margin:20px;">
+    <button onclick="confirmPembelian()">
+        Confirm Pembelian
+    </button>
+</div>
+
+<footer> 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<html>
+<head>
+<title>Dessert</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Menu Dessert</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+<a href="#">Makanan</a>
+<ul>
+<li><a href="menu1.html">Nasi & Mie</a></li>
+<li><a href="menu1,2.html">Lauk</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Minuman</a>
+<ul>
+<li><a href="menu2.html">Dingin</a></li>
+<li><a href="menu2,2.html">Hangat</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Snack</a>
+<ul>
+<li><a href="menu3.html">Gorengan</a></li>
+<li><a href="menu3,2.html">Ringan</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Dessert</a>
+<ul>
+<li><a href="menu4.html">Manis</a></li>
+<li><a href="menu4,2.html">Dingin</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">Paket</a>
+<ul>
+<li><a href="menu5.html">Hemat</a></li>
+<li><a href="menu5,2.html">Keluarga</a></li>
+</ul>
+</li>
+
+<li>🛒 <span id="cart">0</span></li>
+</ul>
+</nav>
+
+
+<div class="container">
+
+<div class="card">
+<img src="es.jpg">
+<h3>Es Krim</h3>
+<p>Manis dingin</p>
+<p>Rp 10.000</p>
+<button onclick="beli('Es Krim')">Beli</button>
+</div>
+
+<div class="card">
+<img src="puding.jpg">
+<h3>Puding</h3>
+<p>Lembut</p>
+<p>Rp 9.000</p>
+<button onclick="beli('Puding')">Beli</button>
+</div>
+
+<div class="card">
+<img src="waffle.jpg">
+<h3>Waffle</h3>
+<p>Renyaah</p>
+<p>Rp 18.000</p>
+<button onclick="beli('Waffle')">Beli</button>
+</div>
+
+<div class="card">
+<img src="cc.jpg">
+<h3>Cupcake</h3>
+<p>Manis</p>
+<p>Rp 13.000</p>
+<button onclick="beli('cupcake')">Beli</button>
+</div>
+
+</div>
+<div style="text-align:center; margin:20px;">
+    <button onclick="confirmPembelian()">
+        Confirm Pembelian
+    </button>
+</div>
+<footer> 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
